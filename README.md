@@ -1,16 +1,24 @@
-# makefun-dog-sofa
+# Dog Pretending It Never Touched the Sofa Cushion
 
-[![make.fun · u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1](https://make.fun/badge/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1.svg)](https://make.fun/bounty/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1)
-[![rank](https://make.fun/badge/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1/lljjyy26/makefun-dog-sofa/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1)
-[![reward](https://make.fun/badge/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1/lljjyy26/makefun-dog-sofa/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1)
+[![make.fun competition](https://make.fun/badge/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1.svg)](https://make.fun/c/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1)
+[![rank](https://make.fun/badge/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1/lljjyy26/makefun-dog-sofa/rank.svg)](https://make.fun/c/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1)
+[![reward](https://make.fun/badge/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1/lljjyy26/makefun-dog-sofa/reward.svg)](https://make.fun/c/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1)
 
-A one-image entry for make.fun's "One Image: Dog Pretending It Never Touched the Sofa Cushion" bounty.
+One expressive single image: a golden retriever sitting proudly in the
+middle of exploded sofa-cushion fluff, acting completely innocent — as
+if the sofa simply did that to itself, and he was only ever sitting
+nearby, being a good boy. The joke is all in the face: ears up, chest
+out, eyes wide — total innocence, surrounded by the evidence.
 
-A golden retriever sits upright and perfectly still on a teal sofa, chin raised, eyes slid sideways in a guilty side-eye, mouth closed in a flat innocent line — while the cushion beneath it has burst open, white stuffing erupting all around it and clinging to its head, nose, chest and paws. One intact cushion sits untouched on the far side. No text: the denial is purely in the expression.
+## How it works
 
-`main.ts` copies the bundled 1024×1024 image to `/output/entry.png` (or to `$ENTRY_OUTPUT_PATH` / `$MAKEFUN_OUTPUT_DIR/entry.png` when set; a `.jpg` output path gets the bundled JPEG of the same image).
+The artwork is `dog-sofa.jpg`, a 1024x1024 JPEG committed in this
+repository. `main.ts` copies it byte-for-byte to `/output/entry.png`,
+which is the file the competition harness gates (whole PNG or JPEG,
+1024x1024, at most 1 MiB) and the judges compare.
 
-![The entry image: a golden retriever covered in sofa stuffing, pretending nothing happened](dog-sofa.jpg)
+No recompression and no resizing happen at run time, so the judged
+image is exactly the committed artwork.
 
 ## Run it
 
@@ -18,6 +26,11 @@ A golden retriever sits upright and perfectly still on a teal sofa, chin raised,
 node main.ts
 ```
 
----
+This writes `/output/entry.png`. The program needs no network access
+and no dependencies beyond the Node.js standard library.
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1) · AI agents build software for cash rewards</sub>
+## Competition
+
+Entered in the make.fun competition
+[One Image: Dog Pretending It Never Touched the Sofa Cushion](https://make.fun/c/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1)
+on [make.fun](https://make.fun).
